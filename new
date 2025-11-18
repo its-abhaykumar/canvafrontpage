@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Canva Style Landing Page</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Inter", sans-serif;
+        }
+        
+        body {
+            background: #ffffff;
+            overflow-x: hidden;
+        }
+        
+        .navbar {
+            width: 100%;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: absolute;
+            top: 0;
+            z-index: 20;
+        }
+        
+        .logo {
+            font-family: 'Pacifico', cursive;
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: #ffffff;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+        
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.95rem;
+            opacity: 0.9;
+            transition: opacity 0.25s ease;
+        }
+        
+        .nav-links a:hover {
+            opacity: 1;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #7b5bff, #4b9bff, #2ad4c9);
+            color: #fff;
+            padding: 150px 20px 120px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .blob {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.18;
+        }
+        
+        .blob-1 {
+            width: 350px;
+            height: 350px;
+            top: -80px;
+            left: -80px;
+            background: #ffffff;
+        }
+        
+        .blob-2 {
+            width: 300px;
+            height: 300px;
+            bottom: -70px;
+            right: -70px;
+            background: #ffffff;
+            opacity: 0.12;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        
+        @media (min-width: 768px) {
+            .hero h1 {
+                font-size: 4.2rem;
+            }
+        }
+        
+        .hero p {
+            max-width: 650px;
+            margin: 0 auto;
+            font-size: 1.15rem;
+            opacity: 0.95;
+        }
+        
+        .search-box {
+            margin: 40px auto 0;
+            background: #ffffff;
+            padding: 14px 22px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            max-width: 500px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: box-shadow 0.25s ease;
+        }
+        
+        .search-box:hover {
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+        }
+        
+        .search-box input {
+            flex: 1;
+            border: none;
+            outline: none;
+            font-size: 1rem;
+            padding-left: 12px;
+        }
+        
+        .cta-buttons {
+            margin-top: 40px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 12px 26px;
+            border-radius: 30px;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: transform 0.25s ease, opacity 0.25s ease;
+            border: none;
+        }
+        
+        .btn-primary {
+            background: #ffffff;
+            color: #4b00ff;
+        }
+        
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.25);
+            color: #ffffff;
+            backdrop-filter: blur(8px);
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            opacity: 0.9;
+        }
+        
+        .features {
+            padding: 80px 20px;
+            text-align: center;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        
+        .features h2 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        .feature-grid {
+            display: grid;
+            gap: 30px;
+            margin-top: 40px;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        }
+        
+        .feature-card {
+            padding: 25px;
+            border-radius: 20px;
+            background: #fafafa;
+            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .feature-card h3 {
+            margin-bottom: 10px;
+            font-size: 1.4rem;
+            color: #444;
+        }
+        
+        .feature-card p {
+            font-size: 0.95rem;
+            color: #666;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="logo">Canva</div>
+
+        <div class="nav-links">
+            <a href="#">Templates</a>
+            <a href="#">Features</a>
+            <a href="#">Pricing</a>
+            <a href="#">Login</a>
+        </div>
+    </div>
+
+    <section class="hero">
+
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+
+        <h1>Design anything in seconds.</h1>
+        <p>Create stunning designs easily using drag-and-drop tools and beautiful templates.</p>
+
+        <div class="search-box">
+            <svg width="22" height="22" fill="none" stroke="#777" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round"
+        d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1010.5 18a7.5 7.5 0 006.15-3.35z"/>
+      </svg>
+            <input type="text" placeholder="Search templates..." />
+        </div>
+
+        <div class="cta-buttons">
+            <button class="btn btn-primary">Start Designing</button>
+            <button class="btn btn-secondary">Explore Templates</button>
+        </div>
+
+    </section>
+
+    <section class="features">
+        <h2>Everything you need to create beautiful designs</h2>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <h3>Drag and Drop Editor</h3>
+                <p>Easily move, resize, and style elements to create anything you imagine.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Thousands of Templates</h3>
+                <p>Choose from logos, posters, presentations, social media designs, and more.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Free Media Library</h3>
+                <p>Access photos, illustrations, icons, shapes and videos directly inside Canva.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>
